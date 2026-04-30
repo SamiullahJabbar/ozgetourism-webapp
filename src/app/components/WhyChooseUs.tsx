@@ -106,7 +106,7 @@ export default function WhyChooseUs() {
               Our Strengths
             </span>
             <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl text-foreground mt-2 mb-8 leading-tight">
-              Why Choose <span className="text-gradient-gold">Ozge Tourism?</span>
+              Why Choose Ozge Tourism?
             </h2>
 
             <div className="flex flex-col gap-5">
@@ -200,9 +200,8 @@ export default function WhyChooseUs() {
                 <button
                   key={i}
                   onClick={() => setActiveImg(i)}
-                  className={`w-1.5 rounded-full transition-all duration-300 ${
-                    i === activeImg ? 'h-5 bg-accent' : 'h-1.5 bg-white/30 hover:bg-white/60'
-                  }`}
+                  className={`w-1.5 rounded-full transition-all duration-300 ${i === activeImg ? 'h-5 bg-accent' : 'h-1.5 bg-white/30 hover:bg-white/60'
+                    }`}
                   aria-label={`View image ${i + 1}`}
                 />
               ))}

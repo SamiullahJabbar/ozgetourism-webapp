@@ -73,10 +73,9 @@ export default function BookingForm() {
   };
 
   const inputClass = (field: keyof FormErrors) =>
-    `w-full bg-input border rounded-xl px-4 py-3 text-foreground placeholder-muted-foreground text-sm focus:outline-none focus:ring-2 focus:ring-accent/50 transition-all duration-200 ${
-      errors[field]
-        ? 'border-red-500/60 focus:ring-red-500/30'
-        : 'border-border focus:border-accent/50'
+    `w-full bg-input border rounded-xl px-4 py-3 text-foreground placeholder-muted-foreground text-sm focus:outline-none focus:ring-2 focus:ring-accent/50 transition-all duration-200 ${errors[field]
+      ? 'border-red-500/60 focus:ring-red-500/30'
+      : 'border-border focus:border-accent/50'
     }`;
 
   return (
@@ -96,7 +95,7 @@ export default function BookingForm() {
               Start Your Journey
             </span>
             <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl text-foreground mt-2 mb-5 leading-tight">
-              Book an Adventure <span className="text-gradient-gold">With Us</span>
+              Book an Adventure With Us
             </h2>
             <p className="text-base sm:text-lg text-muted-foreground leading-relaxed mb-6 sm:mb-8">
               Book adventures of any kind across all over Central Asia for yourself, your family
@@ -115,8 +114,8 @@ export default function BookingForm() {
                   <h3 className="font-display text-base sm:text-lg text-foreground mb-1">
                     Our Bold Promise
                   </h3>
-                  <p className="text-sm text-muted-foreground leading-relaxed">
-                    <span className="text-accent font-semibold">100% full refund</span> if you
+                  <p className="text-sm text-foreground leading-relaxed font-medium">
+                    <span className="font-semibold">100% full refund</span> if you
                     don&apos;t genuinely enjoy your adventure. No questions asked. No fine print.
                     Your satisfaction is our only metric.
                   </p>

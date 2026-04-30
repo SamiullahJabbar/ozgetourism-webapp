@@ -26,7 +26,7 @@ export default function AboutUs() {
             Our Story
           </span>
           <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl text-foreground mt-2 mb-4">
-            About <span className="text-gradient-gold">Ozge Tourism</span>
+            About Ozge Tourism
           </h2>
         </div>
 
@@ -173,7 +173,7 @@ export default function AboutUs() {
             </a>
           </div>
           <p className="text-sm text-muted-foreground mt-6">
-            Follow us on social media: <span className="text-accent font-medium">@OzgeTourism</span>
+            Follow us on social media: <span className="text-foreground font-medium">@OzgeTourism</span>
           </p>
           <p className="text-base text-foreground mt-4 font-medium">
             See you soon on our adventures! :)
